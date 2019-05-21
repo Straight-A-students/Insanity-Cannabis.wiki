@@ -86,11 +86,21 @@
 
 ### Game
 #### new Game(app)
-  + App       app
-  + Array     gameBricks [Brick]
-  + Number    timeCounter
-  + Number    stepCounter
-  + Function  isResolve()
+  + App          app
+  + GameBrick[]  bricks[]
+  + Number       timeCounter
+  + Number       stepCounter
+  + Function     start() - Added in 1032c93
+  + Function     pause() - Added in 1032c93
+  + Function     getTime() - Added in 1032c93
+  + Function     timePadding() - Added in 1032c93
+  + Function     getTimeFormatted() - Added in 1032c93
+  + Function     getStep() - Added in 1032c93
+  + Function     getStepFormatted() - Added in 1032c93
+  + Function     rotateX() - Added in a9d2e32
+  + Function     rotateY() - Added in a9d2e32
+  + Function     rotateZ() - Added in a9d2e32
+  + Function     isResolve() - Added in da44d08
 
 ### App
 #### new App()
