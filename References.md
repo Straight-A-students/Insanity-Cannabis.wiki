@@ -6,6 +6,8 @@
 ## autotest
 * headless-chrome: https://developers.google.com/web/updates/2017/04/headless-chrome
 * puppeteer: https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md
+## YouTube
+* https://developers.google.com/youtube/iframe_api_reference
 
 # SRS/Content
 1. Wikipedia contributors. (2019, February 10). Instant Insanity. In Wikipedia, The Free Encyclopedia. Retrieved 07:26, April 18, 2019, from https://en.wikipedia.org/w/index.php?title=Instant_Insanity&oldid=882613264
