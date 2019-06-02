@@ -105,7 +105,7 @@
 11 lines
 
 
-# [achievement](https://github.com/Straight-A-students/Instant-Insanity/blob/master/achievement.js)
+# [brick](https://github.com/Straight-A-students/Instant-Insanity/blob/master/brick.js)
 ## Const
 ### POSSIBLEQUATERNION
 19 lines
