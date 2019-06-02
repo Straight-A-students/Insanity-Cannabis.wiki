@@ -186,7 +186,7 @@
 17 lines
 
 
-# [game](https://github.com/Straight-A-students/Instant-Insanity/blob/master/game.js)
+# [app](https://github.com/Straight-A-students/Instant-Insanity/blob/master/app.js)
 ## Class
 ### App
 #### constructor()
