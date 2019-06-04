@@ -17,3 +17,6 @@
 # SRS/Writing
 * http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group2.pdf
 * https://online.visual-paradigm.com
+
+# Other
+* Answer to the Ultimate Question of Life, The Universe, and Everything https://ani.gamer.com.tw/animeVideo.php?sn=12332
